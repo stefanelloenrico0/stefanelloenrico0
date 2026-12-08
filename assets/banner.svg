@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+<title id="title">Enrico Stefanello — Full-Stack Developer and Product Builder</title>
+<desc id="desc">Navy and lavender banner with a luminous abstract curve.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B1020"/><stop offset="1" stop-color="#202447"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#7770C8" stop-opacity=".38"/><stop offset="1" stop-color="#7770C8" stop-opacity="0"/></radialGradient>
+<linearGradient id="line"><stop stop-color="#514B84" stop-opacity=".05"/><stop offset=".58" stop-color="#A59AE9" stop-opacity=".8"/><stop offset="1" stop-color="#777BC1" stop-opacity=".12"/></linearGradient>
+</defs>
+<rect width="1280" height="360" rx="14" fill="url(#bg)"/>
+<ellipse cx="1060" cy="320" rx="520" ry="265" fill="url(#glow)"/>
+<g fill="none" stroke="url(#line)" stroke-width="1.5"><path opacity="0.190" d="M-50 275 C260 105 720 505 1330 155"/><path opacity="0.215" d="M-50 280 C260 113 720 500 1330 161"/><path opacity="0.240" d="M-50 285 C260 121 720 495 1330 167"/><path opacity="0.265" d="M-50 290 C260 129 720 490 1330 173"/><path opacity="0.290" d="M-50 295 C260 137 720 485 1330 179"/><path opacity="0.315" d="M-50 300 C260 145 720 480 1330 185"/><path opacity="0.340" d="M-50 305 C260 153 720 475 1330 191"/><path opacity="0.365" d="M-50 310 C260 161 720 470 1330 197"/><path opacity="0.390" d="M-50 315 C260 169 720 465 1330 203"/><path opacity="0.415" d="M-50 320 C260 177 720 460 1330 209"/><path opacity="0.440" d="M-50 325 C260 185 720 455 1330 215"/><path opacity="0.465" d="M-50 330 C260 193 720 450 1330 221"/><path opacity="0.490" d="M-50 335 C260 201 720 445 1330 227"/><path opacity="0.515" d="M-50 340 C260 209 720 440 1330 233"/><path opacity="0.540" d="M-50 345 C260 217 720 435 1330 239"/><path opacity="0.565" d="M-50 350 C260 225 720 430 1330 245"/><path opacity="0.590" d="M-50 355 C260 233 720 425 1330 251"/><path opacity="0.615" d="M-50 360 C260 241 720 420 1330 257"/><path opacity="0.640" d="M-50 365 C260 249 720 415 1330 263"/><path opacity="0.665" d="M-50 370 C260 257 720 410 1330 269"/><path opacity="0.690" d="M-50 375 C260 265 720 405 1330 275"/><path opacity="0.715" d="M-50 380 C260 273 720 400 1330 281"/><path opacity="0.740" d="M-50 385 C260 281 720 395 1330 287"/><path opacity="0.765" d="M-50 390 C260 289 720 390 1330 293"/></g>
+<g stroke="#C2B8FF" stroke-linecap="round" stroke-width="7"><path d="M630 47l-17 35"/><path d="M654 47l-17 35"/></g>
+<text x="640" y="146" text-anchor="middle" fill="#F6F2FF" font-family="Georgia, serif" font-size="54" letter-spacing="-1">Enrico Stefanello</text>
+<text x="640" y="190" text-anchor="middle" fill="#D6D4EE" font-family="Arial, sans-serif" font-size="23">Full-Stack Developer &amp; Product Builder</text>
+<text x="640" y="230" text-anchor="middle" fill="#B2B4D3" font-family="Arial, sans-serif" font-size="13" letter-spacing="4">WEB · MOBILE · CLOUD · AI</text>
+<text x="640" y="319" text-anchor="middle" fill="#DBD5FF" font-family="Arial, sans-serif" font-size="16">stefanelloenrico.com</text>
+</svg>
